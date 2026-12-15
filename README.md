@@ -31,9 +31,5 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-light.svg" alt="Instagram link button" width="23%"></picture></a> <a href="https://github.com/Namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-light.svg" alt="GitHub link button" width="23%"></picture></a> <a href="https://linkedin.com/in/namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img src="profile/cards/link-linkedin-light.svg" alt="LinkedIn link button" width="23%"></picture></a> <a href="mailto:saininaman643@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-mail-light.svg"><img src="profile/cards/link-mail-light.svg" alt="Email link button" width="23%"></picture></a>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main footer card" width="100%"></picture>
 </p>

@@ -74,32 +74,6 @@
       "tags": ["algorithms", "dsa"]
     }
   ],
-  "links": [
-    {
-      "name": "Instagram",
-      "label": "@namansaini2531",
-      "url": "https://instagram.com/namansaini2531",
-      "icon": "instagram"
-    },
-    {
-      "name": "GitHub",
-      "label": "Namansaini2531",
-      "url": "https://github.com/Namansaini2531",
-      "icon": "github"
-    },
-    {
-      "name": "LinkedIn",
-      "label": "namansaini2531",
-      "url": "https://linkedin.com/in/namansaini2531",
-      "icon": "linkedin"
-    },
-    {
-      "name": "Email",
-      "label": "saininaman643@gmail.com",
-      "url": "mailto:saininaman643@gmail.com",
-      "icon": "mail"
-    }
-  ],
   "colors": {
     "light": {
       "card": "#FBF3EC",

@@ -1417,12 +1417,15 @@ function buildReadme({ config, projectMeta, linkMeta }) {
         `<a href="${xmlEscape(p.url)}">${pictureTag({ baseName: p.baseName, alt: `${p.name} project card`, width: '49%' })}</a>`
     )
     .join(' ');
-  const linksRow = linkMeta
-    .map(
-      (l) =>
-        `<a href="${xmlEscape(l.url)}">${pictureTag({ baseName: l.baseName, alt: `${l.name} link button`, width: '23%' })}</a>`
-    )
-    .join(' ');
+  const linksBlock =
+    linkMeta.length > 0
+      ? `\n<p align="center">\n  ${linkMeta
+          .map(
+            (l) =>
+              `<a href="${xmlEscape(l.url)}">${pictureTag({ baseName: l.baseName, alt: `${l.name} link button`, width: '23%' })}</a>`
+          )
+          .join(' ')}\n</p>\n`
+      : '\n';
 
   return `<p align="center">
   ${pictureTag({ baseName: 'header', alt: `${name} profile header card`, width: '100%' })}
@@ -1455,12 +1458,7 @@ function buildReadme({ config, projectMeta, linkMeta }) {
 <p align="center">
   ${projectPair2}
 </p>
-
-<p align="center">
-  ${linksRow}
-</p>
-
-<p align="center">
+${linksBlock}<p align="center">
   ${pictureTag({ baseName: 'footer', alt: 'git push origin main footer card', width: '100%' })}
 </p>
 `;
@@ -1554,6 +1552,14 @@ async function main() {
 
   const readme = buildReadme({ config, projectMeta, linkMeta });
   await fs.writeFile(README_PATH, readme, 'utf8');
+
+  const existing = await fs.readdir(CARDS_DIR);
+  const keep = new Set(written);
+  for (const file of existing) {
+    if (file.endsWith('.svg') && !keep.has(file)) {
+      await fs.unlink(path.join(CARDS_DIR, file));
+    }
+  }
 
   console.log(
     `Rendered ${written.length} validated SVG cards (${data.isSample ? 'sample data' : 'live GitHub data'}) and updated README.md.`
