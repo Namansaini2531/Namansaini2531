@@ -1,0 +1,119 @@
+{
+  "username": "Namansaini2531",
+  "headerName": "NAMAN",
+  "role": "Student",
+  "location": "India",
+  "photo": "profile/Naman Favicon.png",
+  "about": [
+    {
+      "message": "feat: building animated square-grid SVG profile cards",
+      "date": "today"
+    },
+    {
+      "message": "docs: learning systems design, APIs & full-stack tooling",
+      "date": "this week"
+    },
+    {
+      "message": "ship: built & shipped open-source web utilities",
+      "date": "last month"
+    },
+    {
+      "message": "init: started coding and building software projects",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "C++", "icon": "cplusplus" }
+  ],
+  "projects": [
+    {
+      "name": "Namansaini2531",
+      "url": "https://github.com/Namansaini2531/Namansaini2531",
+      "description": "Animated square-grid SVG cards powering my GitHub profile README.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["svg", "css-animation", "github-actions"]
+    },
+    {
+      "name": "dev-cli-kit",
+      "url": "https://github.com/Namansaini2531",
+      "description": "Starter project slot — update repo name, URL, and tags in config.json.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["cli", "tooling"]
+    },
+    {
+      "name": "api-playground",
+      "url": "https://github.com/Namansaini2531",
+      "description": "Starter project slot — update repo name, URL, and tags in config.json.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "api", "automation"]
+    },
+    {
+      "name": "algo-notes",
+      "url": "https://github.com/Namansaini2531",
+      "description": "Starter project slot — update repo name, URL, and tags in config.json.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["algorithms", "dsa"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "label": "@namansaini2531",
+      "url": "https://instagram.com/namansaini2531",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "label": "Namansaini2531",
+      "url": "https://github.com/Namansaini2531",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "namansaini2531",
+      "url": "https://linkedin.com/in/namansaini2531",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "saininaman643@gmail.com",
+      "url": "mailto:saininaman643@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
