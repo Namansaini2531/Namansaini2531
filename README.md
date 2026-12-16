@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Namansaini2531/Namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" alt="Namansaini2531 project card" width="49%"></picture></a> <a href="https://github.com/Namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" alt="dev-cli-kit project card" width="49%"></picture></a>
+  <a href="https://github.com/Namansaini2531/Namansaini2531"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-light.svg" alt="Bharat Shield project card" width="49%"></picture></a> <a href="https://github.com/Namansaini2531/IOT-IDS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-light.svg" alt="IOT Anomaly and Intrusion Detection System project card" width="49%"></picture></a>
 </p>
 
 <p align="center">
