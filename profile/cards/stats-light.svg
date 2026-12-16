@@ -118,7 +118,7 @@
     <rect x="62" y="178" width="54" height="14" rx="3.5" fill="#E1141A" class="block-drop d7"/>
     <rect x="62" y="160" width="54" height="14" rx="3.5" fill="#9A0B10" class="block-drop d8"/>
     <rect x="62" y="142" width="54" height="14" rx="3.5" fill="#9A0B10" class="block-drop d10"/>
-    <text x="89" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" class="num-pop d13">1050</text>
+    <text x="89" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" class="num-pop d13">1055</text>
     <text x="89" y="330" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Commits</text>
   </g>
 
