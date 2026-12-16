@@ -42,7 +42,7 @@
   ],
   "projects": [
     {
-      "name": "Namansaini2531",
+      "name": "Bharat Shield",
       "url": "https://github.com/Namansaini2531/Namansaini2531",
       "description": "Animated square-grid SVG cards powering my GitHub profile README.",
       "language": "JavaScript",
@@ -50,12 +50,12 @@
       "tags": ["svg", "css-animation", "github-actions"]
     },
     {
-      "name": "dev-cli-kit",
-      "url": "https://github.com/Namansaini2531",
-      "description": "Starter project slot — update repo name, URL, and tags in config.json.",
-      "language": "TypeScript",
+      "name": "IOT Anomaly and Intrusion Detection System",
+      "url": "https://github.com/Namansaini2531/IOT-IDS",
+      "description": "An AI Based anomaly and intrusion detection system for iot devices",
+      "language": "Python",
       "languageColor": "#3178C6",
-      "tags": ["cli", "tooling"]
+      "tags": ["iot", "Machine Learning"]
     },
     {
       "name": "api-playground",
