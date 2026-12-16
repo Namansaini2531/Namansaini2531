@@ -50,7 +50,7 @@
       "tags": ["svg", "css-animation", "github-actions"]
     },
     {
-      "name": "IOT Anomaly and Intrusion Detection System",
+      "name": "IOT IDS",
       "url": "https://github.com/Namansaini2531/IOT-IDS",
       "description": "An AI Based anomaly and intrusion detection system for iot devices",
       "language": "Python",
