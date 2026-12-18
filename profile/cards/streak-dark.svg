@@ -12,7 +12,7 @@
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 700;
-  src: url("data:font/woff2;base64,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") format('woff2');
+  src: url("data:font/woff2;base64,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") format('woff2');
 }
     text {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -140,7 +140,7 @@
   <rect x="32" y="25" width="12" height="12" rx="3" fill="#FF5A5E"/>
   <text x="52" y="36" font-size="15" font-weight="700" fill="#FBF3EC">CONTRIBUTION STREAK</text>
   
-  <text x="1248" y="36" text-anchor="end" font-size="12.5" font-weight="400" fill="#A98F8B">Dec 14, 2025 – Dec 17, 2026</text>
+  <text x="1248" y="36" text-anchor="end" font-size="12.5" font-weight="400" fill="#A98F8B">Dec 14, 2025 – Dec 18, 2026</text>
 
   <!-- Month & Day labels -->
   <g>
@@ -533,6 +533,7 @@
     <rect x="846" y="126" width="12" height="12" rx="2.5" fill="#5A0D12" class="sq cal-day d23"/>
     <rect x="846" y="141" width="12" height="12" rx="2.5" fill="#9A1218" class="sq cal-day d23"/>
     <rect x="846" y="156" width="12" height="12" rx="2.5" fill="#24100F" class="sq cal-day d23"/>
+    <rect x="846" y="171" width="12" height="12" rx="2.5" fill="#24100F" class="sq cal-day d23"/>
     <rect x="500" y="125" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.4" class="sq streak-lit d29"/>
     <rect x="500" y="140" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.4" class="sq streak-lit d30"/>
     <rect x="500" y="155" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.4" class="sq streak-lit d31"/>
@@ -577,14 +578,14 @@
     <rect x="904" y="74" width="10" height="10" rx="2.5" fill="#9A1218"/>
     <text x="922" y="84" font-size="12.5" font-weight="700" fill="#A98F8B">Total Contributions</text>
     <text x="904" y="111" font-size="22" font-weight="700" fill="#FBF3EC">1,339</text>
-    <text x="904" y="130" font-size="11.5" font-weight="400" fill="#A98F8B">Dec 14, 2025 – Dec 17, 2026</text>
+    <text x="904" y="130" font-size="11.5" font-weight="400" fill="#A98F8B">Dec 14, 2025 – Dec 18, 2026</text>
   </g>
 
   <g class="stat-item d12">
     <rect x="904" y="152" width="10" height="10" rx="2.5" fill="#E1141A"/>
     <text x="922" y="162" font-size="12.5" font-weight="700" fill="#A98F8B">Current Streak</text>
-    <text x="904" y="189" font-size="22" font-weight="700" fill="#FBF3EC">3 days</text>
-    <text x="904" y="208" font-size="11.5" font-weight="400" fill="#A98F8B">Dec 14, 2026 – Dec 16, 2026</text>
+    <text x="904" y="189" font-size="22" font-weight="700" fill="#FBF3EC">0 days</text>
+    <text x="904" y="208" font-size="11.5" font-weight="400" fill="#A98F8B">No active streak</text>
   </g>
 
   <g class="stat-item d17">
